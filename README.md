@@ -2,7 +2,7 @@
 
 A compact, practical **multi-rail DC-DC power distribution board** designed in **Altium Designer**. It steps down a **24V DC** input into regulated **+12V**, **+5V**, and **+3.3V** output rails using high-efficiency switching buck converters and a linear LDO regulator.
 
-![3D Render of Power Distributor PCB](docs/render.jpeg)
+![3D Render of Power Distributor PCB](render.jpeg)
 
 ## Overview
 
