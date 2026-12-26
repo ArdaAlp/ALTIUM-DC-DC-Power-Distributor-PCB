@@ -35,6 +35,9 @@ This project was developed to serve as a reliable bench/project power distributi
 | **+5V** | LM2596S-5.0 | Step-Down (Buck) | 220 µH | `J3` (`TBP01R1-508-02BE`) |
 | **+3.3V** | AZ1117CH-3.3TRG1 | Linear (LDO) | — | `J4` (`TBP01R1-508-02BE`) |
 
+## Download Here
+[Download (.zip)](./DC_DC_Power_Distributor_PCB.zip?raw=true)
+
 ## Project Structure
 
 ```text
