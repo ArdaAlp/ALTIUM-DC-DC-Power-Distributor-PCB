@@ -1,4 +1,4 @@
-# Multi-Rail DC-DC Power Distributor PCB (24V to 12V / 5V / 3.3V)
+# Multi-Rail DC-DC Power Distributor PCB<br>(24V to 12V / 5V / 3.3V)
 
 A compact, practical **multi-rail DC-DC power distribution board** designed in **Altium Designer**. It steps down a **24V DC** input into regulated **+12V**, **+5V**, and **+3.3V** output rails using high-efficiency switching buck converters and a linear LDO regulator.
 
